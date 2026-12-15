@@ -80,7 +80,7 @@ class _SplashScreenUiState extends State<SplashScreenUi> {
                   ),
                   const SizedBox(height: 6),
                   Text(
-                    'Created by Ninnin SAU TEAM',
+                    'Created by Pongpiset SAU TEAM',
                     style: TextStyle(
                       color: Colors.white.withValues(alpha: 0.55),
                       fontSize: 12,
