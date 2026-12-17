@@ -33,11 +33,11 @@ class _ShowAllRunUiState extends State<ShowAllRunUi> {
   Widget build(BuildContext context) {
     return Scaffold(
       appBar: AppBar(
-        backgroundColor: const Color(0xFF090359),
+        backgroundColor: const Color.fromARGB(255, 88, 83, 139),
         title: const Text(
           'Run Tracker',
           style: TextStyle(
-            color: Colors.white,
+            color: Color.fromARGB(255, 233, 217, 172),
           ),
         ),
         centerTitle: true,
@@ -54,10 +54,10 @@ class _ShowAllRunUiState extends State<ShowAllRunUi> {
 
           getAllRunDatas();
         },
-        backgroundColor: const Color(0xFF090359),
+        backgroundColor: const Color.fromARGB(255, 53, 50, 105),
         child: const Icon(
           Icons.add,
-          color: Colors.white,
+          color: Color.fromARGB(255, 221, 233, 153),
         ),
       ),
       floatingActionButtonLocation: FloatingActionButtonLocation.centerFloat,
@@ -109,7 +109,7 @@ class _ShowAllRunUiState extends State<ShowAllRunUi> {
                   ),
                   trailing: Icon(
                     Icons.arrow_forward_ios,
-                    color: Colors.green,
+                    color: const Color.fromARGB(255, 102, 235, 107),
                   ),
                   leading: runDatas?[index].runImageUrl != ''
                   ? Image.network(runDatas![index].runImageUrl!,width: 50,height: 50,fit: BoxFit.cover)
